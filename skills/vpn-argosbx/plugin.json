@@ -1,0 +1,1 @@
+{"name":"vpn-argosbx","description":"用 Argosbx 一键脚本在 VPS 上搭建 VLESS Reality VPN","version":"1.0.0","skills":[{"name":"vpn-argosbx","path":"SKILL.md","description":"Argosbx VPN 搭建指南：购买 VPS → 一键安装 → v2rayN 客户端配置 → 网络优化"}]}
